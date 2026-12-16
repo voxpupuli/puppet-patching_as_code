@@ -3,4 +3,8 @@
 ---
 fixtures:
   forge_modules:
-#     stdlib: "puppetlabs/stdlib"
+    stdlib: "puppetlabs/stdlib"
+    extlib: "puppet/extlib"
+    reboot: "puppetlabs/reboot"
+    powershell: "puppetlabs/powershell"
+    pwshlib: "puppetlabs/pwshlib"
